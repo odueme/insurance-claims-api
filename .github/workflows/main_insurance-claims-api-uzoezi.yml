@@ -27,7 +27,7 @@ jobs:
         run: dotnet build InsuranceClaimsApi/InsuranceClaimsApi.csproj --configuration Release
 
       - name: dotnet publish
-        run: dotnet publish InsuranceClaimsApi/InsuranceClaimsApi.csproj -c Release -o ...
+        run: dotnet publish InsuranceClaimsApi/InsuranceClaimsApi.csproj -c Release -o "${{env.DOTNET_ROOT}}/myapp"
 
       - name: Upload artifact for deployment job
         uses: actions/upload-artifact@v4
