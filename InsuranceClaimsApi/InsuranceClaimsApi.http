@@ -1,0 +1,11 @@
+@InsuranceClaimsApi_HostAddress = http://localhost:5261
+
+GET {{InsuranceClaimsApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{InsuranceClaimsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
