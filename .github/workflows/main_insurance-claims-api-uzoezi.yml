@@ -26,6 +26,9 @@ jobs:
       - name: Build with dotnet
         run: dotnet build InsuranceClaimsApi/InsuranceClaimsApi.csproj --configuration Release
 
+      - name: Test
+        run: dotnet test InsuranceClaimsApi.Tests/InsuranceClaimsApi.Tests.csproj --configuration Release
+
       - name: dotnet publish
         run: dotnet publish InsuranceClaimsApi/InsuranceClaimsApi.csproj -c Release -o "${{env.DOTNET_ROOT}}/myapp"
 

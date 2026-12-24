@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InsuranceClaimsApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd6c5fd545772f46993bbeb57c9940656fef885e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5915da1833d890a77287d0f4dd626c379a83c366")]
 [assembly: System.Reflection.AssemblyProductAttribute("InsuranceClaimsApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InsuranceClaimsApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

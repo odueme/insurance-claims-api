@@ -165,3 +165,4 @@ C:\Users\uzoez\insuranceApi\InsuranceClaimsApi\bin\Debug\net11.0\ru\Microsoft.Co
 C:\Users\uzoez\insuranceApi\InsuranceClaimsApi\bin\Debug\net11.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\uzoez\insuranceApi\InsuranceClaimsApi\bin\Debug\net11.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\uzoez\insuranceApi\InsuranceClaimsApi\bin\Debug\net11.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\uzoez\insuranceApi\InsuranceClaimsApi\obj\Debug\net11.0\InsuranceClaimsApi.sourcelink.json
